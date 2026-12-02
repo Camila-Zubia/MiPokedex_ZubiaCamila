@@ -9,7 +9,6 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
-import zubia.camila.mypokedex.model.data.interfaces.IPokemonRepository
 import zubia.camila.mypokedex.model.domain.Pokemon
 import zubia.camila.mypokedex.sqlite.PokemonSQLRepository
 

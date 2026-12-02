@@ -1,6 +1,5 @@
 package zubia.camila.mypokedex.sqlite
 
-import android.R.attr.name
 import android.content.ContentValues
 import android.database.Cursor
 import zubia.camila.mypokedex.model.domain.Pokemon

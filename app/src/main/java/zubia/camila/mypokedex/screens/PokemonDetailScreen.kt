@@ -19,6 +19,7 @@ import zubia.camila.mypokedex.viewmodel.PokemonDetailViewModel
 fun PokemonDetailScreen(
     innerPadding: PaddingValues,
     pokemon: Pokemon,
+    numPokemon: Int = 0,
     onPreviousClick: () -> Unit,
     onNextClick: () -> Unit,
     pokemonViewModel: PokemonDetailViewModel

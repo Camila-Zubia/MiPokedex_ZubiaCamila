@@ -19,7 +19,7 @@ object PokemonSerializer: Serializer<Pokemon> {
         type = "",
         description = "",
         height = 0f,
-        weight= 0f,
+        weight = 0f,
         fav = false,
         ability = "",
         image = R.drawable.wtp

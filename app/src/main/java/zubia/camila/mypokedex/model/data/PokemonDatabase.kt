@@ -2,6 +2,7 @@ package zubia.camila.mypokedex.model.data
 
 import androidx.compose.runtime.Composable
 import zubia.camila.mypokedex.R
+import zubia.camila.mypokedex.model.data.retrofit.RetrofitClient
 import zubia.camila.mypokedex.model.domain.Pokemon
 
 val bulbasaur = Pokemon(
@@ -130,6 +131,8 @@ val pokemonList = listOf(
 
 )
 
+val retrofitApi = RetrofitClient.apiService
+
 @Composable
 fun getFavoritePokemons(): List<Pokemon> {
     return pokemonList.filter {
@@ -140,3 +143,18 @@ fun getFavoritePokemons(): List<Pokemon> {
 fun getPokemonIndex(id: Int): Int{
     return pokemonList.indexOfFirst { it.num == id }
 }
+
+
+/**
+ * suspend fun getPokemons(): List<Pokemon>{
+ *     withContext((Dispatchers.IO)){
+ *         try{
+ *             val listaResponse = retrofitApi.getPokemons()
+ *             if (listaResponse.isSuccessful){
+ *                 val lista = listaResponse.body()
+ *             }
+ *         }catch (){}
+ *     }
+ * }
+ */
+
